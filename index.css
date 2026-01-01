@@ -1,0 +1,158 @@
+
+*{
+  color: white;
+   font-family: "PT Serif", serif;
+}
+body {
+  background-image: linear-gradient(to right, black, rgb(69, 4, 116), black);
+}
+
+nav {
+ 
+
+  margin: 35px;
+  margin-left: 200px;
+  display: flex;
+  gap: 500px;
+  align-items: center;
+  background-color: antiquewhite;
+  padding: 8px;
+  padding-right: 35px;
+  border-radius: 40px;
+  /* Key glass effect properties */
+  background-color: rgba(95, 98, 107, 0.1); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* The magic blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+
+
+position: fixed;
+top: 0;
+
+  /* transition */
+  transition: box-shadow 0.3s ease;
+}
+nav ul {
+  display: flex;
+  gap: 50px;
+  margin-right: 75px;
+  margin-top: 10px;
+  list-style: none;
+
+}
+
+nav:hover {
+  box-shadow: -5px -5px 23px yellow, 5px 5px 23px rgb(132, 193, 62);
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover{
+  color: aqua;
+  padding: 10PX;
+  
+  border-radius: 20PX;
+ 
+   background-color: rgba(95, 98, 107, 0.1); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* The magic blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+}
+
+
+
+
+
+
+#btn{
+  margin-top: 20px;
+  color: indigo;
+  padding: 15PX;
+  padding-left: 35px;
+  padding-right: 35px;
+  font-size: larger;
+  font-weight: bolder;
+  border-radius: 8px;
+ 
+  border: solid 3PX;
+  background-color: rgba(95, 98, 107, 0.1); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* The magic blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+}
+
+#btn:hover{
+  animation: pulse; 
+  animation-duration: .8s; 
+   box-shadow: -5px -5px 23px indigo,5px 5px 23px indigo
+}
+
+
+#home{
+  display: flex;justify-content: space-around;
+  margin-top: 290px;
+}
+
+#img1{
+   box-shadow: -5px -5px 23px orange,5px 5px 23px yellow
+}
+#firstP{
+  display: flex;justify-content: space-around;
+  margin-top: 100px;
+}
+.parent-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+  gap: 30px;
+}
+.icon-container a {
+  font-size: 40px;
+  color: black;
+ 
+}
+.icon-container:hover{
+  
+   animation: pulse; 
+  animation-duration: .8s;
+
+}
+#touch{
+  width: 800px;
+  height: 500px;
+  background-color: rgba(95, 98, 107, 0.1); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* The magic blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+
+}
+#touch input{
+ margin-left: 140px;
+border-radius: 10px;
+ padding: 10px;
+
+ background-color: rgba(95, 98, 107, 0.1); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* The magic blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+
+}
+
+#BTN2{
+   color:indianred;
+  padding: 9PX;
+  padding-left: 20px;
+  padding-right: 35px;
+  font-size: larger;
+  font-weight: bolder;
+  border-radius: 8px;
+  margin-left: 140px;
+ 
+  border: solid 3PX;
+  background-color: rgba(95, 98, 107, 0.1); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* The magic blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+}
+#BTN2:hover{
+  animation: pulse; 
+  animation-duration: .8s; 
+   box-shadow: -5px -5px 23px indigo,5px 5px 23px indigo
+}
